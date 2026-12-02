@@ -1,0 +1,579 @@
+<devicedata>
+    <copyright></copyright>
+    <creator>DIY</creator>
+    <manufacturer>Yamaha</manufacturer>
+    <name>Yamaha RX500A</name>
+    <model>RX500A</model>
+    <created>2026-12-02</created>
+    <modified>2026-12-02</modified>
+    <version>1</version>
+    <auto_update>false</auto_update>
+    <minimum_auto_update_version>1</minimum_auto_update_version>
+    <small>devices_sm/receiver.gif</small>
+    <large>devices_lg/receiver.gif</large>
+    <control>lua_gen</control>
+    <controlmethod>ip</controlmethod>
+    <driver>DriverWorks</driver>
+    <proxies qty="1">
+        <proxy proxybindingid="5001" primary="True" name="Yamaha RX500A">receiver</proxy>
+    </proxies>
+    <capabilities>
+        <audio_consumer_count>9</audio_consumer_count>
+        <audio_provider_count>2</audio_provider_count>
+        <video_consumer_count>7</video_consumer_count>
+        <video_provider_count>1</video_provider_count>
+        <can_switch>True</can_switch>
+        <can_switch_separately>False</can_switch_separately>
+        <requires_separate_switching>False</requires_separate_switching>
+        <can_upclass>False</can_upclass>
+        <can_downclass>False</can_downclass>
+        <has_discrete_input_select>True</has_discrete_input_select>
+        <has_toad_input_select>False</has_toad_input_select>
+        <has_discrete_volume_control>True</has_discrete_volume_control>
+        <has_up_down_volume_control>True</has_up_down_volume_control>
+        <has_discrete_mute_control>True</has_discrete_mute_control>
+        <has_toggle_mute_control>True</has_toggle_mute_control>
+        <has_discrete_bass_control>False</has_discrete_bass_control>
+        <has_discrete_treble_control>False</has_discrete_treble_control>
+        <has_discrete_balance_control>False</has_discrete_balance_control>
+        <has_discrete_loudness_control>False</has_discrete_loudness_control>
+        <throttled_vol_ms_rate>300</throttled_vol_ms_rate>
+        <has_discrete_surround_mode_select>True</has_discrete_surround_mode_select>
+        <has_toad_surround_mode_select>False</has_toad_surround_mode_select>
+        <surround_modes>
+            <surround_mode><id>1</id><name>Straight</name></surround_mode>
+            <surround_mode><id>2</id><name>Standard</name></surround_mode>
+            <surround_mode><id>3</id><name>Surround Decoder</name></surround_mode>
+            <surround_mode><id>4</id><name>2ch Stereo</name></surround_mode>
+            <surround_mode><id>5</id><name>7ch Stereo</name></surround_mode>
+            <surround_mode><id>6</id><name>Sci-Fi</name></surround_mode>
+            <surround_mode><id>7</id><name>Drama</name></surround_mode>
+            <surround_mode><id>8</id><name>Sports</name></surround_mode>
+            <surround_mode><id>9</id><name>Action Game</name></surround_mode>
+        </surround_modes>
+    </capabilities>
+    <connections>
+        <connection>
+            <id>1</id>
+            <facing>6</facing>
+            <connectionname>IR Output</connectionname>
+            <type>1</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <classes>
+                <class><classname>IR_OUT</classname></class>
+            </classes>
+        </connection>
+        <connection>
+            <id>5001</id>
+            <facing>6</facing>
+            <connectionname>Yamaha RX500A</connectionname>
+            <type>2</type>
+            <consumer>False</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <classes>
+                <class><classname>RECEIVER</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>6001</id>
+            <facing>6</facing>
+            <connectionname>Network</connectionname>
+            <type>4</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <classes>
+                <class><classname>TCP</classname></class>
+            </classes>
+            <ports><port>
+                <number>50000</number>
+                <auto_connect>True</auto_connect>
+                <monitor_connection>True</monitor_connection>
+                <keep_connection>True</keep_connection>
+                <delimiter>0d0a</delimiter>
+            </port></ports>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>1001</id>
+            <facing>6</facing>
+            <connectionname>HDMI 1</connectionname>
+            <type>5</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <idautobind>1</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>3001</id>
+            <facing>6</facing>
+            <connectionname>HDMI 1</connectionname>
+            <type>6</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <idautobind>1</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>1002</id>
+            <facing>6</facing>
+            <connectionname>HDMI 2</connectionname>
+            <type>5</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <idautobind>3</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>3002</id>
+            <facing>6</facing>
+            <connectionname>HDMI 2</connectionname>
+            <type>6</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <idautobind>3</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>1003</id>
+            <facing>6</facing>
+            <connectionname>HDMI 3</connectionname>
+            <type>5</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <idautobind>5</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>3003</id>
+            <facing>6</facing>
+            <connectionname>HDMI 3</connectionname>
+            <type>6</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <idautobind>5</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>1004</id>
+            <facing>6</facing>
+            <connectionname>HDMI 4</connectionname>
+            <type>5</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <idautobind>7</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>3004</id>
+            <facing>6</facing>
+            <connectionname>HDMI 4</connectionname>
+            <type>6</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <idautobind>7</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>1005</id>
+            <facing>6</facing>
+            <connectionname>HDMI 5</connectionname>
+            <type>5</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <idautobind>9</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>3005</id>
+            <facing>6</facing>
+            <connectionname>HDMI 5</connectionname>
+            <type>6</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <idautobind>9</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>1006</id>
+            <facing>6</facing>
+            <connectionname>HDMI 6</connectionname>
+            <type>5</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <idautobind>11</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>3006</id>
+            <facing>6</facing>
+            <connectionname>HDMI 6</connectionname>
+            <type>6</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <idautobind>11</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>1007</id>
+            <facing>6</facing>
+            <connectionname>HDMI 7</connectionname>
+            <type>5</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>False</linelevel>
+            <idautobind>13</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>3007</id>
+            <facing>6</facing>
+            <connectionname>HDMI 7</connectionname>
+            <type>6</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <idautobind>13</idautobind>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>3011</id>
+            <facing>6</facing>
+            <connectionname>AV1 (Analog)</connectionname>
+            <type>6</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <idautobind>15</idautobind>
+            <classes>
+                <class><classname>STEREO</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>3012</id>
+            <facing>6</facing>
+            <connectionname>AV2 (Analog)</connectionname>
+            <type>6</type>
+            <consumer>True</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <idautobind>17</idautobind>
+            <classes>
+                <class><classname>STEREO</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>2000</id>
+            <facing>1</facing>
+            <connectionname>HDMI Out (to TV)</connectionname>
+            <type>5</type>
+            <consumer>False</consumer>
+            <audiosource>False</audiosource>
+            <videosource>True</videosource>
+            <linelevel>False</linelevel>
+            <classes>
+                <class><classname>HDMI</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>4000</id>
+            <facing>1</facing>
+            <connectionname>Main Output</connectionname>
+            <type>6</type>
+            <consumer>False</consumer>
+            <audiosource>True</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <classes>
+                <class><classname>SPEAKER</classname></class>
+                <class><classname>STEREO</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>4001</id>
+            <facing>1</facing>
+            <connectionname>Zone2 Output</connectionname>
+            <type>6</type>
+            <consumer>False</consumer>
+            <audiosource>True</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <classes>
+                <class><classname>SPEAKER</classname></class>
+                <class><classname>STEREO</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>7000</id>
+            <facing>6</facing>
+            <connectionname>Room Selection - Main</connectionname>
+            <type>7</type>
+            <consumer>False</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <classes>
+                <class><classname>AUDIO_SELECTION</classname></class>
+                <class><classname>AUDIO_VOLUME</classname></class>
+                <class><classname>VIDEO_SELECTION</classname></class>
+            </classes>
+        </connection>
+        <connection proxybindingid="5001">
+            <id>7001</id>
+            <facing>6</facing>
+            <connectionname>Room Selection - Zone2</connectionname>
+            <type>7</type>
+            <consumer>False</consumer>
+            <audiosource>False</audiosource>
+            <videosource>False</videosource>
+            <linelevel>True</linelevel>
+            <classes>
+                <class><classname>AUDIO_SELECTION</classname></class>
+                <class><classname>AUDIO_VOLUME</classname></class>
+            </classes>
+        </connection>
+    </connections>
+    <config>
+        <script file="driver.lua"></script>
+        <properties>
+            <property><name>Control Method</name><type>LIST</type><default>IP</default>
+                <items><item>IP</item><item>IR</item></items>
+                <readonly>false</readonly>
+                <tooltip>IP = Yamaha network (YNCA, port 50000, full discrete control + feedback). IR = discrete Yamaha IR codes (needs an IR emitter on the IR Output binding).</tooltip></property>
+            <property><name>Power On via IR</name><type>LIST</type><default>Off</default>
+                <items><item>Off</item><item>On</item></items>
+                <readonly>false</readonly>
+                <tooltip>In IP mode, also send the discrete IR Power On so a unit with Network Standby off still wakes. Needs an IR emitter attached.</tooltip></property>
+            <property><name>Max Volume</name><type>LIST</type><default>0 dB (reference)</default>
+                <items><item>-20 dB</item><item>-15 dB</item><item>-10 dB</item><item>-5 dB</item><item>0 dB (reference)</item><item>+5 dB</item><item>+10 dB</item><item>+16.5 dB (max)</item></items>
+                <readonly>false</readonly>
+                <tooltip>Maps Control4 100% volume to this dB level (floor is -80 dB). Raise toward +16.5 dB if 100% feels too quiet.</tooltip></property>
+            <property><name>Debug Mode</name><type>LIST</type><default>Off</default>
+                <items><item>Off</item><item>On</item></items>
+                <readonly>false</readonly></property>
+            <property><name>Model</name><type>STRING</type><default></default><readonly>true</readonly></property>
+            <property><name>Driver Version</name><type>STRING</type><default>1.0</default><readonly>true</readonly></property>
+        </properties>
+        <actions>
+            <action><name>Power On</name><command>Power On</command></action>
+            <action><name>Power Off</name><command>Power Off</command></action>
+            <action><name>Toggle Mute</name><command>Toggle Mute</command></action>
+            <action><name>Query Status</name><command>Query Status</command></action>
+        </actions>
+        <documentation><section><title>Yamaha RX500A</title><content><![CDATA[
+Dual-control Yamaha RX500A receiver driver.
+- Control Method = IP: set the receiver IP in Connections > Network (port 50000). Full discrete control
+  with live feedback, no polling. Enable Network Standby on the receiver so IP power-on works.
+- Control Method = IR: bind an IR emitter to the IR Output and use discrete Yamaha codes.
+- Only one YNCA (port 50000) connection is allowed at a time; don't leave the Yamaha app connected.
+- Volume: Max Volume maps 100% to the chosen dB (floor -80 dB).
+IR codes are standard Yamaha AV-receiver NEC codes (verified on the RX-V/RX-A family).
+]]></content></section></documentation>
+        <irsection>
+            <ircodes>
+      <ircode>
+        <id>101</id><name>POWER_ON</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0014 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0014 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 0014 0016 003F 0016 003F 0016 003F 0016 0014 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05E6 0155 0054 0016 0E39</pattern>
+      </ircode>
+      <ircode>
+        <id>102</id><name>POWER_OFF</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0014 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0014 0016 003F 0016 0014 0016 003F 0016 0014 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0014 0016 0014 0016 0014 0016 0014 0016 003F 0016 003F 0016 003F 0016 05E6 0155 0055 0016 0E39</pattern>
+      </ircode>
+      <ircode>
+        <id>103</id><name>VOL_UP</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>104</id><name>VOL_DOWN</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>105</id><name>MUTE</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>111</id><name>HDMI1</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>112</id><name>HDMI2</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>113</id><name>HDMI3</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>114</id><name>HDMI4</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>115</id><name>HDMI5</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>116</id><name>HDMI6</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>117</id><name>HDMI7</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>121</id><name>AV1</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>122</id><name>AV2</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>141</id><name>UP</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>142</id><name>DOWN</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>143</id><name>LEFT</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>144</id><name>RIGHT</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>145</id><name>ENTER</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>146</id><name>RETURN</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>147</id><name>MENU</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>148</id><name>OPTION</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>149</id><name>HOME</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>151</id><name>STOP</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>152</id><name>PAUSE</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>153</id><name>PLAY</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>154</id><name>SKIP_FWD</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+      <ircode>
+        <id>155</id><name>SKIP_REV</name>
+        <transmit>PULSE</transmit><repeatcount>1</repeatcount><delayafter>0</delayafter>
+        <pattern>0000 006D 0022 0002 0155 00AA 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 003F 0016 0015 0016 003F 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 003F 0016 003F 0016 0015 0016 0015 0016 003F 0016 0015 0016 0015 0016 003F 0016 05F7 0155 0055 0016 0E6C</pattern>
+      </ircode>
+            </ircodes>
+            <ircodemacros />
+        </irsection>
+    </config>
+</devicedata>
